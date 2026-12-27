@@ -8,7 +8,7 @@
 //
 //      Extract artist (preferably from albumartist, artist if empty), year (extract from date, or year), album, track number (disk number as well if more disks), title
 //      COPY!! into libraryPath/<artist>/(<year>) <album>/{if disks > 1}:{<disk_number>.}<track_number> - <title>.<extension> and create directories if they don't exist
-//          Example: What I Want remix from disk 2 of zero_one::reloaded from 2020 by The Living Tombstone: libraryPath/The Living Tombstone/(2020) zero_one::reloaded/2.01 - What I Want (Remix).mp3
+//          Example: What I Want remix from disk 2 of zero_one::reloaded from 2025 by The Living Tombstone: libraryPath/The Living Tombstone/(2025) zero_one::reloaded/2.01 - What I Want (Remix).mp3
 //
 //  If a folder is specified ->
 //      Go through files and get files that are NOT taggable audio
